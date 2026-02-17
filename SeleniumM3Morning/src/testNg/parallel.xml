@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="CrossBrowserTesting" parallel="tests" thread-count="5">
+
+ <!-- Chrome Browser Prallel Testing -->
+  <test  name="ChromeTest">
+  <parameter name="Browser" value="chrome"></parameter>
+    <classes>
+      <class name="testNg.ParallelTest"/>
+    </classes>
+  </test> <!-- Test -->
+  
+  <!-- Firefox Browser Prallel Testing -->
+  <test  name="FireFoxTest">
+  <parameter name="Browser" value="firefox"></parameter>
+    <classes>
+      <class name="testNg.ParallelTest"/>
+    </classes>
+  </test> <!-- Test -->
+  
+</suite> <!-- Suite -->
